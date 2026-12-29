@@ -1,6 +1,7 @@
 # Gardner's 5×5 minichess is a draw: a complete, machine-checkable proof
 
 Author: Lazycom. License: [MIT](LICENSE).
+Contact: lazycomchess@gmail.com, or open an [issue](https://github.com/lazycom/gardner-5x5-proof/issues).
 
 From the starting position of Gardner's minichess, neither side can force a win.
 This repository contains two explicit strategies, one for each side, and two separate programs that check them move by move.
