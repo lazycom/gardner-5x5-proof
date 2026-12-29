@@ -1,0 +1,15 @@
+# Built or downloaded, see README.md
+bin/
+tables/
+tables6/
+tools/
+testlibs/
+__pycache__/
+runs/
+*.proof
+*.proof.*
+proofs/*.strategy
+proofs/last.log
+# Too large for git: attach to a release
+proofs/*.xz
+check2_tiny.mjs
