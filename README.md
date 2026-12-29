@@ -129,6 +129,10 @@ You need Linux, Python 3, Node.js, `xz`, about 8 GB of free disk space and 8 GB 
 The programs use up to 6.1 GB of memory at their peak, so with 8 GB close other large programs first.
 Tested on Ubuntu 22.04 with Python 3.10 and Node.js 24. The table builder uses Linux system calls; other systems are untested.
 
+**On Windows,** use WSL 2 (Linux inside Windows) and keep the project in the Linux home folder, not under `/mnt/c`:
+Windows does not distinguish capital and small letters in file names, so 20 pairs of tables, such as `KkRr` and `KkRR`, would overwrite each other.
+Make sure WSL may use enough memory (see above). We have not tested this setup yet.
+
 The two proofs are too large for the repository itself. They are attached to [release v1.0](https://github.com/lazycom/gardner-5x5-proof/releases/tag/v1.0):
 [`white_holds.strategy.xz`](https://github.com/lazycom/gardner-5x5-proof/releases/download/v1.0/white_holds.strategy.xz) (17 MB) and
 [`black_holds.strategy.xz`](https://github.com/lazycom/gardner-5x5-proof/releases/download/v1.0/black_holds.strategy.xz) (163 MB).
